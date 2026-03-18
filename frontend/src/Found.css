@@ -1,0 +1,151 @@
+/* Outer page with background image */
+.found-page {
+  min-height: 100vh;
+  /* background: url('./Images/W-Bg.jpg') no-repeat center center; */
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+/* Container (card) */
+.found-container {
+  max-width: 800px;
+  width: 100%;
+  padding: 30px 40px;
+  background: rgba(8, 13, 103, 0.85); /* dark transparent card */
+  border-radius: 50px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  color: #f1f5f9;
+}
+
+/* Title */
+.found-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Form Styling */
+.found-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.found-form input,
+.found-form textarea {
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 1rem;
+  color: #334155;
+  background: #ffffff;
+}
+
+.found-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* File input */
+.found-form input[type="file"] {
+  border: none;
+  background: none;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+/* Questions section */
+.question-section {
+  margin-top: 20px;
+  background: #f1f5f9;
+  border-radius: 12px;
+  padding: 15px 20px;
+}
+
+.question-section input {
+  width: calc(100% - 140px);
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.question-section button {
+  display: inline-block;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.question-section button:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e3a8a);
+  transform: translateY(-1px);
+}
+
+.question-section ul {
+  list-style: none;
+  padding: 8px 0 0 15px;
+  color: #475569;
+}
+
+.question-section li {
+  padding: 4px 0;
+  font-size: 0.95rem;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #10b981, #047857);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #059669, #065f46);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(16, 185, 129, 0.25);
+}
+
+/* Login message */
+.login-message {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .found-container {
+    padding: 25px;
+  }
+  .found-title {
+    font-size: 1.8rem;
+  }
+  .question-section input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .question-section button,
+  .submit-btn {
+    width: 100%;
+  }
+  .found-form img {
+    display: block;
+    margin: 10px auto;
+    width: 160px;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+}

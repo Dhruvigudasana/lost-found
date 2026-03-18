@@ -1,0 +1,361 @@
+.admin-page {
+  font-family: "Poppins", sans-serif;
+  padding: 24px;
+  min-height: 100vh;
+  background: #f7f7f8;
+}
+
+/* Header */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.title-wrap h1 {
+  margin: 0;
+  color: #1e293b;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+.btn-logout {
+  background: #ef4444;
+  color: white;
+  padding: 9px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-ghost {
+  background: rgba(99, 102, 241, 0.08);
+  color: #4f46e5;
+  padding: 9px 14px;
+  border: 1px solid rgba(99, 102, 241, 0.18);
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-ghost:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Layout */
+.admin-content {
+  display: flex;
+  gap: 18px;
+}
+
+/* Sidebar */
+.admin-nav {
+  min-width: 190px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 8px 22px rgba(2, 6, 23, 0.06);
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  position: sticky;
+  top: 16px;
+}
+
+.admin-nav button {
+  background: transparent;
+  border: none;
+  text-align: left;
+  padding: 11px 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 700;
+  color: #374151;
+}
+
+.admin-nav button:hover {
+  background: rgba(99, 102, 241, 0.06);
+}
+
+.admin-nav button.active {
+  background: rgba(99, 102, 241, 0.12);
+  color: #4f46e5;
+}
+
+/* Main panel */
+.admin-panel {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 8px 22px rgba(2, 6, 23, 0.06);
+}
+
+/* Overview */
+.overview-cards {
+  display: flex;
+  gap: 12px;
+}
+
+.card {
+  flex: 1;
+  padding: 18px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffffff, #fafafa);
+  border: 1px solid #eef2ff;
+  box-shadow: 0 6px 16px rgba(2, 6, 23, 0.04);
+}
+
+.card h3 {
+  margin: 0;
+  color: #6b7280;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.card p {
+  font-size: 30px;
+  margin-top: 10px;
+  color: #111827;
+  font-weight: 800;
+}
+
+.hint {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: rgba(99, 102, 241, 0.07);
+  border: 1px solid rgba(99, 102, 241, 0.16);
+  border-radius: 12px;
+  color: #4338ca;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* Panel top tools */
+.panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.panel-top h2 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.tools {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search {
+  width: 320px;
+  max-width: 52vw;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+  background: #fff;
+}
+
+.search:focus {
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.select {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  outline: none;
+}
+
+/* Table */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 11px 12px;
+  border-bottom: 1px solid #eef2f7;
+  text-align: left;
+  color: #111827;
+}
+
+.admin-table th {
+  color: #64748b;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.admin-table tr:hover td {
+  background: rgba(99, 102, 241, 0.04);
+}
+
+.right {
+  text-align: right;
+}
+
+/* Action buttons */
+.btn {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin-right: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn:hover {
+  filter: brightness(0.97);
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.badge.ok {
+  background: rgba(34, 197, 94, 0.14);
+  color: #15803d;
+  border: 1px solid rgba(34, 197, 94, 0.22);
+}
+
+.badge.warn {
+  background: rgba(245, 158, 11, 0.14);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.22);
+}
+
+.muted {
+  color: #64748b;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+/* Pager */
+.pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid #eef2f7;
+  color: #475569;
+  font-weight: 600;
+}
+
+/* Empty state */
+.empty {
+  padding: 22px;
+  text-align: center;
+  color: #64748b;
+  background: rgba(2, 6, 23, 0.02);
+  border: 1px dashed #e5e7eb;
+  border-radius: 14px;
+}
+
+/* Loading skeleton */
+.skeleton {
+  padding: 10px 0 16px;
+}
+.sk-line {
+  height: 12px;
+  border-radius: 999px;
+  background: rgba(2, 6, 23, 0.07);
+  margin-bottom: 10px;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  background: rgba(15, 23, 42, 0.95);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.35);
+  font-weight: 700;
+  z-index: 9999;
+}
+
+/* Small smooth transitions (nice feel) */
+.btn,
+.btn-danger,
+.btn-logout,
+.btn-ghost,
+.admin-nav button,
+.card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.btn:hover,
+.btn-danger:hover,
+.btn-logout:hover,
+.btn-ghost:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(2, 6, 23, 0.12);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .admin-content {
+    flex-direction: column;
+  }
+  .admin-nav {
+    position: static;
+    flex-direction: row;
+    overflow: auto;
+    gap: 6px;
+  }
+  .admin-nav button {
+    white-space: nowrap;
+  }
+  .overview-cards {
+    flex-direction: column;
+  }
+  .search {
+    width: 100%;
+    max-width: 100%;
+  }
+}
